@@ -1,6 +1,6 @@
 # HOSPITAL APP
 
-Cuando nos presentamos a un centro médico - hospitalario por lo general vemos que el sistema se vuelve lento y pesado lo que lo hace deficiente. Esto en ocasiones es angustiante. A veces es por la mala atención, capacitación inadecuada del personal o saturación de usuarios que requieren atención, en consecuencia de esto algunos usuarios que requieren atención quedan con el mismo problema o incluso en ocasiones ha llegado a morir gente por esto.
+Es un servicio donde se brindará atención al público, que tiene como objetivo hacer más eficiente el sistema en los hospitales a la hora de atender a un paciente. Se llama HOSPITAL APP, y es un producto que beneficia a los usuarios a la hora de presentarse a los centros de atención porque por medio de dispositivos electrónicos, podrán encontrar información antes de llegar a el lugar, viendo el estado actual del lugar como qué doctores se encuentran disponibles y si está muy lleno, para así no tener que llegar al lugar a esperar; a diferencia, de como tradicionalmente se ha hecho que es yendo a los centros hospitalarios.
 
 Creadores del proyecto:
 
